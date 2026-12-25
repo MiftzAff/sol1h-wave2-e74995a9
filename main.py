@@ -25,7 +25,7 @@ import sys
 
 REBAL = 12
 TOPN = 3
-BAND = 0.03
+BAND = 0.035
 DIP_W = 0.5
 
 
